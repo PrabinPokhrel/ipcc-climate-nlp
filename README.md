@@ -205,7 +205,23 @@ ipcc-climate-nlp/
 
 ---
 
-## How to Run
+## Live App
+
+The interactive Streamlit app is deployed and publicly accessible:
+
+**[https://ipcc-climate-nlp-bwgcksyqzzgqomjqe9mwxv.streamlit.app/](https://ipcc-climate-nlp-bwgcksyqzzgqomjqe9mwxv.streamlit.app/)**
+
+Features:
+- Overview tab: publication volume trends, IPCC period distribution, subcategory breakdown
+- Topics tab: top 25 topics bar chart, keyword search across all 63 topics
+- Trends tab: interactive topic frequency over time with IPCC report markers, period comparison heatmap
+- Documents tab: searchable document explorer filtered by topic, year, subcategory, and keyword
+
+No installation required - runs directly in the browser.
+
+---
+
+## How to Run Locally
 
 ```bash
 git clone https://github.com/PrabinPokhrel/ipcc-climate-nlp.git

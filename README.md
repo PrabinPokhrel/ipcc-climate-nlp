@@ -6,6 +6,7 @@
 [![BERTopic](https://img.shields.io/badge/BERTopic-0.17-orange)](https://maartengr.github.io/BERTopic/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen)]()
+[![Live App](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B)](https://ipcc-climate-nlp-bwgcksyqzzgqomjqe9mwxv.streamlit.app/)
 
 > **Portfolio project supporting PhD application to the DEPOPLAND group, ETH Zurich (Dr. Maarten van Strien). Extends the MSc thesis BERTopic pipeline (Pokhrel, Dalarna University, 2025) from SDG literature to IPCC climate adaptation literature, applying the same all-MiniLM-L6-v2 / UMAP / HDBSCAN / c-TF-IDF stack to track how climate adaptation research has evolved across four IPCC report cycles (AR4, AR5, AR6, Post-AR6).**
 
